@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Digital Book Library</title>
+  <link rel="icon" type="image/x-icon" href="icon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="app-header">
+    <div class="header-content">
+      <img src="image.jpg" alt="Book Icon" class="header-logo">
+      <h1 class="header-title">Mini Digital Book Library</h1>
+
+      <!-- Dropdown menu -->
+      <div class="dropdown">
+        <button class="dropbtn">📖 Categories</button>
+        <div class="dropdown-content">
+          <a href="#" data-category="all">All Books</a>
+          <a href="?category= Classic Literature" data-category="Classic Literature">Classic Literature</a>
+          <a href="?category= Adventure" data-category="Adventure">Adventure</a>
+          <a href="?category= High Fantasy" data-category="High Fantasy">High Fantasy</a>
+        </div>
+      </div>
+    </div>
+    <p class="header-subtitle">Explore, Read & Enjoy</p>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main id="main-container">
+    <section id="book-selection"></section>
+
+    <section id="book-content" class="hidden fade">
+      <button id="back-btn">Back</button>
+      <h2 id="book-title"></h2>
+      <pre id="content"></pre>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Mini Digital Book Library</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
